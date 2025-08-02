@@ -1,0 +1,28 @@
+---[로컬 저장소 만들기]---
+
+1. git 설치
+
+2. git init
+폴더에 버전 관리하는 거
+강의 기준으로 \study\springmvc 에서 init을 해야 여러개의 프로젝트를 관리할 수 있음.
+
+3. git add
+git add . 
+
+4. 이름세팅 한 번ㅁ만
+git config --global user.name ~~
+git config --global user.email ~~
+
+5. git commit -m "커밋 메세지"
+
+---[원격 저장소 만들기]---
+6. 로컬저장소에 원격저장소를 연결시킨다. (origin은 별명, 주소가 길기 때문에 앞으로 origin으로 사용한다는 의미)
+git remote add origin https://github.com/moonytyt97-prog/spring-mvc1.git
+
+7. branch  만들기 myt는 각자 알아서 바꾸기
+git branch -M myt
+
+8. git push -u origin myt
+로컬 저장소에 commit 해놓은 것을 원격 저장소로 push 해주는 것임
+
+
