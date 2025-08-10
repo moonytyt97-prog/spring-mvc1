@@ -1,12 +1,12 @@
 ---[로컬 저장소 만들기]---
-
 1. git 설치
 
-2. git init
-폴더에 버전 관리하는 거
+-- 이후 모두 GitBash에서
+2. 폴더에 로컬 저장소 생성
+git init
 강의 기준으로 \study\springmvc 에서 init을 해야 여러개의 프로젝트를 관리할 수 있음.
 
-3. git add
+3. git add 
 git add . 
 
 4. 이름세팅 한 번ㅁ만
